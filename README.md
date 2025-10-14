@@ -67,6 +67,7 @@
   View My Credly Certifications
 </a>
 
+---
 
 ⭐ **If you like my work, give a star!** Your support inspires me to keep building.
 
